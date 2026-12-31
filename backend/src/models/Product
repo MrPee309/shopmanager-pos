@@ -1,0 +1,16 @@
+import mongoose, { Schema } from "mongoose";
+
+const productSchema = new Schema({
+  name: { type: String, required: true, trim: true },
+  sku: { type: String, required: true, unique: true, uppercase: true, trim: true },
+  barcode: { type: String, required: true, unique: true, trim: true },
+  category: { type: String, default: "Other" },
+  variant: { type: String, required: true },
+  costPrice: { type: Number, required: true, min: 0 },
+  sellingPrice: { type: Number, required: true, min: 0 },
+  currency: { type: String, enum: ["GDS", "USD"], required: true },
+  stock: { type: Number, default: 0, min: 0 },
+  lowStockAt: { type: Number, default: 2, min: 0 }
+}, { timestamps: true });
+
+export const Product = mongoose.model("Product", productSchema);
