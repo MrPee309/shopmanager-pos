@@ -1,0 +1,20 @@
+# Development status
+
+## Included in starter
+- React/Vite project shell
+- Dashboard shell
+- Product creation and product listing UI
+- Express API health route
+- MongoDB product model and product routes
+- Camera barcode scanner UI foundation
+
+## Not yet production-ready
+- Authentication and roles
+- Stock movement ledger and purchase workflow
+- Checkout, payment validation, refunds and receipts
+- Cash sessions and accounting
+- Repair workflow
+- Offline sync and conflict handling
+- Backups, audit log and security hardening
+
+Complete and test each item before using the system for real transactions.
